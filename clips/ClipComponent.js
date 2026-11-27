@@ -73,7 +73,7 @@ class ClipComponent extends HTMLElement {
 			}
 		</style>
 		<div id="clip">
-			<video id="video" loop loading="lazy"></video>
+			<video playsinline id="video" loop loading="lazy"></video>
 			<stibarc-icon name="play" size="iconVeryBig" id="playicon" color="white"></stibarc-icon>
 			<div id="bottomui" class="leftalign fadeout">
 				<div id="metadata" class="leftalign flexcolumn flexgrow">
