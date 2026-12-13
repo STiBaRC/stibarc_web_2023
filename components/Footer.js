@@ -19,13 +19,13 @@ class FooterComponent extends HTMLElement {
 			}
 
 			.footerTop {
-				padding: 16px;
+				padding: 8px 16px;
 				display: flex;
 			}
 
 			.footerBottom {
 				background-color: rgba(0, 0, 0, 0.2);
-				padding: 14px 16px;
+				padding: 5px 16px;
 				display: flex;
 				justify-content: space-between;
 				align-items: center;
@@ -47,7 +47,7 @@ class FooterComponent extends HTMLElement {
 			</div>
 			<div class="footerBottom">
 				<div class="flexcontainer">
-					<img class="logo" src="/img/stibarc_head.svg" height="24px">
+					<img class="logo" src="/img/stibarc_head.svg" height="21px">
 					&copy;&nbsp;<span id="year"></span>&nbsp;
 					<a href="https://team.stibarc.com" target="_blank">STiBaRC Team</a>&nbsp;&nbsp;
 				</div>
